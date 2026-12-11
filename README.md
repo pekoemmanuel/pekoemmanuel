@@ -68,5 +68,5 @@ Mon approche d'ingénierie repose sur le découplage matériel/logiciel, la sûr
 ## 📫 Me contacter · *Connect with me*
 
 * **GitHub :** [https://github.com/pekoemmanuel](https://github.com/pekoemmanuel)
-* **LinkedIn :** [https://linkedin.compekoemmanuel](https://linkedin.compekoemmanuel)
+* **LinkedIn :** [https://https://linkedin.com](https://https://linkedin.com)
 * **Email :** pekoemmanuel@gmail.com
